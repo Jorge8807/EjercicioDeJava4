@@ -1,27 +1,21 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <title>Aprendiendo un framework</title>
-    <meta name="viewport" content="width=device.width, initial-scale=1" />
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-sRIl4kxILFyY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-    />
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-    ></script>
-  </head>
-  <body>
-    <div class="container-fluid">
-      <h1>Distribución del presupuesto</h1>
-      <label>Presupuesto: </label>
-      <input type="text" id="cajaPpto" class="form-control" />
-      <label>Número de meses: </label>
-      <input type="text" id="cajaNoMeses" class="form-control" />
-      <button class="btn btn-md btn-primary" id="btnDistribuir">Distribuir</button>
-      <textarea class="form-control" id="textareaResultados" disabled></textarea>
-    </div>
-  </body>
+    <head>
+        <title>Aprendiendo un framework</title>
+        <meta name="viewport" content="width=device.width, initial-scale=1">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    </head>
+    <body>
+        <div class="container-fluid">
+            <h1>Distribución del presupuesto</h1>
+            <label>Presupuesto: </label>
+            <input type="text" id="cajaPpto" class="form-control"></input>
+            <label>Número de meses: </label>
+            <input type="text" id="cajaNoMeses" class="form-control"></input>
+            <button class="btn btn-md btn-primary" id="btnDistribuir">Distribuir</button>
+            <textarea class="form-control" id="textareaResultados" disabled></textarea>
+        <script src="distribucion.js"></script>
+</div>
+    </body>
 </html>
